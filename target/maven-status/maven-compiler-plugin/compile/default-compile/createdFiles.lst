@@ -1,0 +1,4 @@
+main\java\com\example\webcalculator\WebCalculatorApplication.class
+main\java\com\example\webcalculator\model\CalculatorResult.class
+main\java\com\example\webcalculator\controller\CalculatorController.class
+main\java\com\example\webcalculator\service\CalculatorService.class
